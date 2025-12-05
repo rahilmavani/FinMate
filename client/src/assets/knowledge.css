@@ -1,0 +1,136 @@
+/* ===== Base Layout ===== */
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: #f8fafc; /* Light gray background */
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* ===== Main Container ===== */
+  .investment-knowledge-container {
+    padding: 24px;
+    min-height: 100vh;
+    background-color: #f8fafc;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  /* ===== Header Section ===== */
+  .investment-knowledge-container header {
+    text-align: center;
+    margin-bottom: 24px;
+  }
+  
+  .investment-knowledge-container h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #8884d8; /* Changed to your theme color */
+    margin-bottom: 8px;
+  }
+  
+  .investment-knowledge-container p {
+    font-size: 1rem;
+    color: #8884d8;
+  }
+  
+  /* ===== Horizontal Scroll Section ===== */
+  .scroll-container {
+    display: flex;
+    overflow-x: auto;
+    gap: 24px;
+    padding-bottom: 20px;
+    scroll-behavior: smooth;
+    width: 100%;
+    max-width: 1200px;
+  }
+  
+  .scroll-container::-webkit-scrollbar {
+    display: none; /* Chrome, Safari */
+  }
+  
+  .scroll-container {
+    -ms-overflow-style: none; /* IE & Edge */
+    scrollbar-width: none; /* Firefox */
+  }
+  
+  /* ===== Card Styling ===== */
+  .card {
+    background-color: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    padding: 20px;
+    min-width: 320px;
+    max-width: 320px;
+    flex-shrink: 0;
+    transition: all 0.3s ease;
+    border-top: 4px solid #8884d8; /* Added theme color accent */
+  }
+  
+  .card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 18px rgba(136, 132, 216, 0.2); /* Theme color shadow */
+  }
+  
+  .card h2 {
+    font-size: 1.25rem;
+    color: #8884d8; /* Changed to your theme color */
+    margin-bottom: 8px;
+  }
+  
+  .card p {
+    color: #475569;
+    font-size: 0.95rem;
+    margin-bottom: 12px;
+    line-height: 1.4;
+  }
+  
+  /* ===== Video Styling ===== */
+  .video-container iframe {
+    width: 100%;
+    height: 180px;
+    border: none;
+    border-radius: 10px;
+  }
+  
+  /* ===== Footer Section ===== */
+  footer {
+    margin-top: 30px;
+    text-align: center;
+    color: #64748b;
+    font-size: 0.9rem;
+  }
+  
+  footer p:first-child {
+    font-style: italic;
+  }
+  
+  /* ===== Responsive Design ===== */
+  @media (max-width: 768px) {
+    .card {
+      min-width: 280px;
+      max-width: 280px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .investment-knowledge-container h1 {
+      font-size: 1.5rem;
+    }
+  
+    .card {
+      min-width: 260px;
+      padding: 16px;
+    }
+  }
+  
+  /* Hide scrollbar for Chrome, Safari and Edge */
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  
+  /* Hide scrollbar for IE, Edge and Firefox */
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
